@@ -1,0 +1,10 @@
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.xml
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
